@@ -1,0 +1,26 @@
+{
+  "name": "ekaterina/php-sibers-test",
+  "authors": [
+    {
+      "name": "Kittienessless123",
+      "email": "paranina.thebell@gmail.com"
+    }
+  ],
+  "require": {
+    "php": ">=8.0",
+    "ext-pdo_mysql": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "Server\\": "server/"
+    }
+  },
+  "scripts": {
+    "migrate": "php server/bin/console.php migrate",
+    "seed": "php server/bin/console.php seed",
+    "db:reset": "php server/bin/console.php db:reset"
+  },
+  "config": {
+    "optimize-autoloader": true
+  }
+}
